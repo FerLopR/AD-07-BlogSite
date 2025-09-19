@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - El Equipo MotionMakers</title>
+    <meta name="description" content="Ponte en contacto con El Equipo MotionMakers para tu próximo proyecto digital">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">El Equipo MotionMakers</a>
+            <nav class="nav">
+                <a href="index.html" class="nav-link">Inicio</a>
+                <a href="quienes-somos.html" class="nav-link">Quiénes somos</a>
+                <a href="contacto.html" class="nav-link active">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <h1 class="hero-title">
+                    <span class="accent">Contáctanos</span>
+                </h1>
+                <p class="hero-description">
+                    ¿Tienes un proyecto en mente? Nos encantaría conocer tus ideas y ayudarte a hacerlas realidad. Ponte en contacto con El Equipo MotionMakers.
+                </p>
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&h=400&fit=crop&crop=center" alt="Contacto El Equipo MotionMakers">
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Methods -->
+        <section class="contact-methods">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Formas de Contacto</h2>
+                    <p class="section-description">
+                        Elige la forma que más te convenga para ponerte en contacto con nosotros.
+                    </p>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-card">
+                        <div class="contact-icon">📧</div>
+                        <h3>Email</h3>
+                        <p class="contact-description">Escríbenos directamente</p>
+                        <p class="contact-info">contacto@motionmakers.com</p>
+                        <a href="mailto:contacto@motionmakers.com" class="btn btn-outline">Contactar</a>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon">📞</div>
+                        <h3>Teléfono</h3>
+                        <p class="contact-description">Llámanos en horario laboral</p>
+                        <p class="contact-info">+52 (55) 1234-5678</p>
+                        <a href="tel:+525512345678" class="btn btn-outline">Contactar</a>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon">📍</div>
+                        <h3>Ubicación</h3>
+                        <p class="contact-description">Visítanos en nuestro estudio</p>
+                        <p class="contact-info">Ciudad de México, México</p>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon">🕒</div>
+                        <h3>Horarios</h3>
+                        <p class="contact-description">Lunes a Viernes</p>
+                        <p class="contact-info">9:00 AM - 6:00 PM</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Form -->
+        <section class="contact-form-section">
+            <div class="container">
+                <div class="contact-content">
+                    <div class="contact-info-side">
+                        <h2 class="section-title">Envíanos un Mensaje</h2>
+                        <p class="contact-intro">
+                            Completa el formulario y nos pondremos en contacto contigo lo antes posible. Cuéntanos sobre tu proyecto y cómo podemos ayudarte.
+                        </p>
+
+                        <div class="services-list">
+                            <h3>Nuestros Servicios</h3>
+                            <div class="service-item">
+                                <h4>Motion Graphics</h4>
+                                <p>Animaciones y gráficos en movimiento para proyectos digitales</p>
+                            </div>
+                            <div class="service-item">
+                                <h4>Desarrollo Web</h4>
+                                <p>Sitios web modernos y aplicaciones web responsivas</p>
+                            </div>
+                            <div class="service-item">
+                                <h4>Diseño UX/UI</h4>
+                                <p>Experiencias de usuario intuitivas y interfaces atractivas</p>
+                            </div>
+                            <div class="service-item">
+                                <h4>Consultoría Digital</h4>
+                                <p>Estrategias digitales para potenciar tu presencia online</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-side">
+                        <form class="contact-form" id="contactForm">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="nombre">Nombre *</label>
+                                    <input type="text" id="nombre" name="nombre" placeholder="Tu nombre completo" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Email *</label>
+                                    <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="empresa">Empresa / Organización</label>
+                                <input type="text" id="empresa" name="empresa" placeholder="Nombre de tu empresa (opcional)">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="servicio">Servicio de Interés</label>
+                                <select id="servicio" name="servicio">
+                                    <option value="">Selecciona un servicio</option>
+                                    <option value="motion-graphics">Motion Graphics</option>
+                                    <option value="desarrollo-web">Desarrollo Web</option>
+                                    <option value="diseno-ux-ui">Diseño UX/UI</option>
+                                    <option value="consultoria">Consultoría Digital</option>
+                                    <option value="otro">Otro</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="presupuesto">Presupuesto Estimado</label>
+                                <select id="presupuesto" name="presupuesto">
+                                    <option value="">Selecciona un rango</option>
+                                    <option value="menos-5k">Menos de $5,000</option>
+                                    <option value="5k-15k">$5,000 - $15,000</option>
+                                    <option value="15k-30k">$15,000 - $30,000</option>
+                                    <option value="30k-50k">$30,000 - $50,000</option>
+                                    <option value="mas-50k">Más de $50,000</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="mensaje">Mensaje *</label>
+                                <textarea id="mensaje" name="mensaje" placeholder="Cuéntanos sobre tu proyecto, objetivos y cualquier detalle relevante..." required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-full">Enviar Mensaje</button>
+
+                            <p class="form-disclaimer">
+                                Al enviar este formulario, aceptas que nos pongamos en contacto contigo sobre tu consulta.
+                            </p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Preguntas Frecuentes</h2>
+                    <p class="section-description">
+                        Respuestas a las preguntas más comunes sobre nuestros servicios.
+                    </p>
+                </div>
+
+                <div class="faq-list">
+                    <div class="faq-item">
+                        <h3>¿Cuánto tiempo toma completar un proyecto?</h3>
+                        <p>El tiempo varía según la complejidad del proyecto. Un sitio web básico puede tomar 2-4 semanas, mientras que proyectos más complejos con motion graphics pueden requerir 6-12 semanas.</p>
+                    </div>
+
+                    <div class="faq-item">
+                        <h3>¿Trabajan con clientes internacionales?</h3>
+                        <p>Sí, trabajamos con clientes de todo el mundo. Utilizamos herramientas de comunicación digital para mantener una colaboración fluida sin importar la ubicación.</p>
+                    </div>
+
+                    <div class="faq-item">
+                        <h3>¿Ofrecen soporte post-lanzamiento?</h3>
+                        <p>Absolutamente. Ofrecemos diferentes planes de soporte y mantenimiento para asegurar que tu proyecto continúe funcionando perfectamente después del lanzamiento.</p>
+                    </div>
+
+                    <div class="faq-item">
+                        <h3>¿Cómo manejan los pagos?</h3>
+                        <p>Trabajamos con un sistema de pagos por etapas: 50% al inicio del proyecto y 50% al completar. Para proyectos grandes, podemos establecer un cronograma de pagos personalizado.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section">
+            <div class="container">
+                <h2 class="cta-title">¿Listo para Comenzar?</h2>
+                <p class="cta-description">
+                    No esperes más para hacer realidad tu proyecto. Contáctanos hoy y descubre cómo El Equipo MotionMakers puede ayudarte a alcanzar tus objetivos digitales.
+                </p>
+                <div class="cta-buttons">
+                    <a href="mailto:contacto@motionmakers.com" class="btn btn-primary">Enviar Email</a>
+                    <a href="tel:+525512345678" class="btn btn-outline">Llamar Ahora</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>El Equipo MotionMakers</h3>
+                    <p>Un blog minimalista y moderno para compartir ideas y conocimientos.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Integrantes</h4>
+                    <ul class="team-list">
+                        <li>Dante López</li>
+                        <li>Gracia Palma</li>
+                        <li>Isaac Barrios</li>
+                        <li>Guillermo Olivares</li>
+                        <li>Diana Beatriz</li>
+                        <li>Emiliano Muñoz</li>
+                        <li>Christian Rubí</li>
+                        <li>Raúl Vargas</li>
+                        <li>Fernando López</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <p>contacto@motionmakers.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 El Equipo MotionMakers. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
